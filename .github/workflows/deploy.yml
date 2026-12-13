@@ -13,7 +13,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Deploy with Wrangler
+      - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: b4a9d6d55078009ff75dfac01f83fe80
+          command: pages deploy public --project-name=pemo-www --branch=main
