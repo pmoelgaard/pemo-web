@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peter A. Moelgaard | Building with Claude</title>
+  <meta name="description" content="Explore Peter A. Moelgaard’s Claude Code activity by the hour and try three prompts for XTND’s mail, task and signature tools.">
+  <link rel="canonical" href="https://claude.pemo.me/">
+  <meta property="og:url" content="https://claude.pemo.me/">
+  <meta property="og:title" content="I build with Claude. | Peter A. Moelgaard">
+  <meta property="og:description" content="A day on my Claude Code clock, plus three workflows from XTND.">
+  <meta property="og:image" content="https://claude.pemo.me/assets/portrait.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f1e4">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&family=Source+Serif+4:ital,opsz,wght@1,60,450&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/claude/site.css">
+  <script src="/claude/clock.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand label" href="https://pemo.me/"><img src="/assets/portrait.jpg" alt="" width="40" height="40">Peter A. Moelgaard</a>
+    <nav aria-label="Main">
+      <a href="#work">Workflows</a>
+      <a href="https://pemo.me/contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero" aria-labelledby="intro">
+      <div class="intro">
+        <a class="handle label" href="https://claude.ai/u/donpedro" rel="me">
+          <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+            <path stroke="currentColor" d="M5 5H27M5 16H27M5 27H27M16 5V27" stroke-width="2"/>
+            <g fill="currentColor"><circle cx="5" cy="5" r="3"/><circle cx="16" cy="5" r="4"/><circle cx="27" cy="5" r="3"/><circle cx="5" cy="16" r="3"/><circle cx="16" cy="16" r="4"/><circle cx="27" cy="16" r="3"/><circle cx="5" cy="27" r="3"/><circle cx="16" cy="27" r="4"/><circle cx="27" cy="27" r="3"/></g>
+          </svg>
+          @donpedro on Claude <span aria-hidden="true">↗</span>
+        </a>
+        <h1 id="intro">I build with<br><em>Claude.</em></h1>
+        <p>At XTND, we build tools that let Claude work across your inbox, project board and contracts. Here’s how I use them.</p>
+        <a class="button" href="#work">Explore the workflows <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <div class="clock" role="slider" aria-label="Claude Code tool calls by hour in Bangkok" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" aria-valuetext="All hours" aria-describedby="guide">
+          <svg viewBox="-250 -250 500 500" aria-hidden="true" id="dial"></svg>
+          <div class="readout" aria-hidden="true">
+            <span class="label" id="hour">Claude Code</span>
+            <strong id="value">122,049</strong>
+            <span class="label">Tool calls</span>
+          </div>
+        </div>
+        <figcaption id="guide">Explore by hour · Bangkok time</figcaption>
+      </figure>
+    </section>
+    <section class="wrap stats" aria-label="Claude Code activity">
+      <dl>
+        <div><dt>Sessions</dt><dd>320</dd></div>
+        <div><dt>Active days</dt><dd>138</dd></div>
+        <div><dt>MCP calls</dt><dd>26,646</dd></div>
+        <div><dt>Agent calls</dt><dd>860</dd></div>
+      </dl>
+      <details>
+        <summary>Claude Code snapshot · 25 Jun to 12 Dec 2026</summary>
+        <p>I counted unique tool requests in my local Claude Code session logs. The clock groups them by time of day across the entire period. Active days and sessions each have at least one request. MCP and agent calls are included in the total. This snapshot excludes subagent logs and unreadable records, and counts requests regardless of outcome.</p>
+      </details>
+    </section>
+    <section class="wrap work" id="work" aria-labelledby="work-title">
+      <div>
+        <span class="label">XTND Dynamics / MCP</span>
+        <h2 id="work-title">From inbox<br>to <em>signature.</em></h2>
+        <p>We use the Model Context Protocol (MCP) to connect Claude to our apps. Try each prompt in Claude with the matching connector enabled.</p>
+      </div>
+      <div class="examples">
+        <details open>
+          <summary><small>01</small> XMail</summary>
+          <h3>Find the promise buried in a thread</h3>
+          <blockquote>Search my inbox for the latest proposal we discussed this week. What did I promise, to whom, and by when? Quote the lines that support each answer. Draft a reply for my review and leave it unsent.</blockquote>
+        </details>
+        <details>
+          <summary><small>02</small> X360</summary>
+          <h3>Check whether the work is on track</h3>
+          <blockquote>Compare the commitments above with my open tasks in X360. Flag missing tasks, conflicting deadlines and blocked work. Suggest the first three actions I should take today. Leave the board unchanged.</blockquote>
+        </details>
+        <details>
+          <summary><small>03</small> XSign</summary>
+          <h3>See who still needs to sign</h3>
+          <blockquote>Find the matching agreement in XSign. If there’s more than one possible match, ask me to choose. Show who has signed and who is still outstanding. If everyone has signed, check the verification result. Do not send reminders.</blockquote>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="https://pemo.me/">← PEMO.me</a>
+    <a href="https://claude.ai/u/donpedro">@donpedro on Claude ↗</a>
+  </footer>
+</body>
+</html>
